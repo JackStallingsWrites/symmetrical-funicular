@@ -13,20 +13,20 @@
   <title>Velvet Kink Confessional — Jack Stallings</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --ink:        #1C1C1C;
-      --bone:       #F5F0E8;
-      --bone-dim:   rgba(245, 240, 232, 0.62);
-      --bone-faint: rgba(245, 240, 232, 0.10);
-      --oxblood:    #7A1E1E;
-      --oxblood-light:#A33A35;
-      --rule:       rgba(245, 240, 232, 0.12);
+      --ink:        #0E0E10;
+      --bone:       #F2EEE8;
+      --bone-dim:   rgba(242, 238, 232, 0.62);
+      --bone-faint: rgba(242, 238, 232, 0.10);
+      --oxblood:    #4B0F14;
+      --oxblood-light:#F2EEE8;
+      --rule:       rgba(242, 238, 232, 0.12);
       --serif:      'EB Garamond', Georgia, serif;
-      --sans:       'Inter', system-ui, sans-serif;
+      --sans:       'Montserrat', system-ui, sans-serif;
     }
 
     html { scroll-behavior: smooth; }
@@ -40,7 +40,7 @@
       overflow-x: hidden;
     }
 
-    ::selection { background: var(--oxblood); color: var(--bone); }
+    ::selection { background: var(--bone); color: var(--ink); }
 
     /* ── Nav ── */
     .nav {
@@ -48,7 +48,7 @@
       top: 0; left: 0; right: 0;
       z-index: 100;
       padding: 1rem clamp(1.25rem, 5vw, 3rem);
-      background: rgba(28, 28, 28, 0.92);
+      background: rgba(14, 14, 16, 0.92);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--bone-faint);
@@ -60,7 +60,7 @@
       font-family: var(--sans);
       font-size: 1.1rem;
       font-weight: 700;
-      color: var(--oxblood);
+      color: var(--bone);
       text-decoration: none;
       letter-spacing: 0.06em;
     }
@@ -83,15 +83,15 @@
       font-family: var(--sans);
       font-size: 0.75rem;
       font-weight: 600;
-      color: var(--bone);
-      background: var(--oxblood);
+      color: var(--ink);
+      background: var(--bone);
       padding: 0.45rem 1.1rem;
       border-radius: 2px;
       text-decoration: none;
       letter-spacing: 0.06em;
       transition: background 0.2s;
     }
-    .nav-cta:hover { background: var(--oxblood-light); }
+    .nav-cta:hover { background: var(--bone-dim); }
 
     /* ── Page ── */
     .page {
@@ -122,7 +122,7 @@
     .warning-block {
       border: 1px solid var(--oxblood);
       border-radius: 2px;
-      background: rgba(122, 30, 30, 0.08);
+      background: rgba(242, 238, 232, 0.03);
       padding: 1.5rem 1.75rem;
       margin-bottom: 1.5rem;
     }
@@ -131,7 +131,7 @@
       font-size: 0.62rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--oxblood);
+      color: var(--bone);
       font-weight: 700;
       margin-bottom: 0.6rem;
     }
@@ -177,7 +177,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--bone-faint);
+      color: var(--bone-dim);
       margin-bottom: 2rem;
     }
 
@@ -188,8 +188,8 @@
 
     .btn {
       display: inline-block;
-      background: var(--oxblood);
-      color: var(--bone);
+      background: var(--bone);
+      color: var(--ink);
       padding: 0.85rem 2.25rem;
       font-family: var(--sans);
       font-size: 0.75rem;
@@ -200,7 +200,7 @@
       border-radius: 2px;
       transition: background 0.2s;
     }
-    .btn:hover { background: var(--oxblood-light); }
+    .btn:hover { background: var(--bone-dim); }
 
     /* ── Footer ── */
     .footer {
@@ -246,7 +246,7 @@
 
     <p class="body-text">For adults ready for the other door.</p>
 
-    <p class="sub-text">First recordings underway &middot; June 2026</p>
+    <p class="sub-text">In the making</p>
 
     <div class="cta-block">
       <a href="https://knowjack.substack.com/subscribe" class="btn" target="_blank" rel="noopener noreferrer">Follow on Substack &rarr;</a>
