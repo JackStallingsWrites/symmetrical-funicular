@@ -17,13 +17,14 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --ink:        #0E0E10;
-      --bone:       #F2EEE8;
-      --bone-dim:   rgba(242, 238, 232, 0.62);
-      --bone-faint: rgba(242, 238, 232, 0.10);
+    /* Reading page: bone ground, ink type. --ink is the ground, --bone the type. */
+      --ink:        #F2EEE8;
+      --bone:       #0E0E10;
+      --bone-dim:   rgba(14, 14, 16, 0.62);
+      --bone-faint: rgba(14, 14, 16, 0.12);
       --oxblood:    #4B0F14;
-      --oxblood-light:#F2EEE8;
-      --rule:       rgba(242, 238, 232, 0.12);
+      --oxblood-light:#0E0E10;
+      --rule:       rgba(14, 14, 16, 0.14);
       --serif:      'EB Garamond', 'Georgia', serif;
       --sans:       'Montserrat', system-ui, sans-serif;
     }
@@ -47,7 +48,7 @@
       top: 0; left: 0; right: 0;
       z-index: 100;
       padding: 1rem clamp(1.25rem, 5vw, 3rem);
-      background: rgba(14, 14, 16, 0.92);
+      background: rgba(242, 238, 232, 0.94);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--bone-faint);
