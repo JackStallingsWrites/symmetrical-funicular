@@ -55,6 +55,10 @@
       <a href="https://knowjack.substack.com/subscribe"
          class="btn-primary fade-in"
          target="_blank" rel="noopener noreferrer">Pull Up a Chair</a>
+      <p class="hero-paths fade-in">
+        <a href="/the-louder-girl/">Read a story</a>
+        <a href="/listen/chico-1-the-name/">Listen to Chico</a>
+      </p>
       <p class="hero-note fade-in">Free dispatches from the concrete hearth. No algorithms. No noise.</p>
     </div>
     <div class="hero-scroll" aria-hidden="true">↓</div>
@@ -81,9 +85,8 @@
           <p class="door-desc">
             Dispatches from the concrete hearth. Shorts and poems.
           </p>
-          <a href="https://knowjack.substack.com"
+          <a href="/read/"
              class="door-link"
-             target="_blank" rel="noopener noreferrer"
              aria-label="Enter The Street — Read vertical">
             Enter the Street →
           </a>
@@ -148,9 +151,9 @@
         </p>
       </div>
       <div class="about-works fade-in">
-        <span class="section-eyebrow">Recent Writing</span>
+        <span class="section-eyebrow">Selected Writing</span>
 
-        <!-- FEATURED — pinned, most recent -->
+        <!-- FEATURED — pinned -->
         <a href="/the-louder-girl/"
            class="works-featured">
           <span class="works-featured-meta">FICTION · JULY 2026</span>
@@ -243,11 +246,27 @@
       </p>
     </div>
 
-    <!-- JS populates this. Skeleton cards are shown during load. -->
+    <!-- Fallback: three selected pieces. Shown until the live feed loads,
+         and kept if it fails. main.js replaces them with live posts. -->
     <div class="feed-grid" id="feed-grid" aria-live="polite" aria-label="Dispatch cards">
-      <div class="feed-card feed-card--skeleton" aria-hidden="true"></div>
-      <div class="feed-card feed-card--skeleton" aria-hidden="true"></div>
-      <div class="feed-card feed-card--skeleton" aria-hidden="true"></div>
+      <a href="/read/where-have-all-the-old-men-gone/" class="feed-card">
+        <span class="feed-card-category">Elegy</span>
+        <h3 class="feed-card-title">Where Have All the Old Men Gone?</h3>
+        <p class="feed-card-excerpt">For Earshel Miller. Startown · Starmount Village · the long ride home.</p>
+        <time class="feed-card-date">June 2026</time>
+      </a>
+      <a href="/listen/chico-1-the-name/" class="feed-card">
+        <span class="feed-card-category">Muses &amp; Roots</span>
+        <h3 class="feed-card-title">The Name — The Chico Series, Episode 1</h3>
+        <p class="feed-card-excerpt">Chico, the name everybody called him, never made it onto paper.</p>
+        <time class="feed-card-date">November 2026</time>
+      </a>
+      <a href="/paper-airplane/" class="feed-card">
+        <span class="feed-card-category">Fiction</span>
+        <h3 class="feed-card-title">Paper Airplane</h3>
+        <p class="feed-card-excerpt">A fire tower, two brothers, and the weight that settles when grief has nowhere to go.</p>
+        <time class="feed-card-date">March 2026</time>
+      </a>
     </div>
 
     <div class="feed-footer fade-in">
