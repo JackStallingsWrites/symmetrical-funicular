@@ -32,7 +32,7 @@
   --terracotta:  #F2EEE8;
   --sage:        #F2EEE8;
 
-  /* Confess — The Hearth */
+  /* Confess — The Confessional */
   --sapphire:    #F2EEE8;
   --oxblood:       #4B0F14;
   --oxblood-light: #F2EEE8;
@@ -367,6 +367,25 @@ body {
   letter-spacing: 0.03em;
   margin-top: -0.625rem;
 }
+
+.hero-paths {
+  display: flex;
+  gap: 1.75rem;
+  justify-content: center;
+  margin-top: 1.25rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.hero-paths a {
+  color: var(--bone);
+  text-decoration: none;
+  border-bottom: 1px solid var(--oxblood);
+  padding-bottom: 0.2rem;
+}
+.hero-paths a:hover { border-bottom-color: var(--bone); }
+.hero-inner .hero-paths.fade-in { transition-delay: 0.50s; }
 
 .hero-scroll {
   position: absolute;
