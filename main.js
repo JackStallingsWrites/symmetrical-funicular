@@ -130,14 +130,14 @@ function observeNewFadeEls() {
   // ── Render ────────────────────────────────────────────────────
 
   function buildCard(item) {
-    const title   = esc(item.title || 'Untitled Dispatch');
+    const title   = esc(item.title || 'Untitled');
     const link    = esc(item.link  || 'https://knowjack.substack.com');
     const date    = esc(formatDate(item.pubDate));
     const rawText = plainText(item.description || item.content || '');
     const excerpt = rawText.length > 165
       ? esc(rawText.slice(0, 165)) + '…'
       : esc(rawText);
-    const cat     = esc((item.categories && item.categories[0]) || 'Dispatch');
+    const cat     = esc((item.categories && item.categories[0]) || 'Newsletter');
 
     return (
       '<a href="' + link + '" ' +
@@ -181,7 +181,7 @@ function observeNewFadeEls() {
       // Otherwise keep the static selected pieces already in the HTML.
     } catch (err) {
       // Network failure or API error: keep the static selected pieces already in the HTML.
-      console.warn('[TSJ Feed] Could not load dispatches:', err.message);
+      console.warn('[TSJ Feed] Could not load the feed:', err.message);
     }
   }
 
