@@ -49,19 +49,25 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
-# ─── Named redirects ─────────────────────────────────────────────
-[[redirects]]
-  from   = "/theses"
-  to     = "https://knowjack.substack.com/p/95-theses?r=3895d8"
-  status = 301
+# ─── Keep VKC and the paid page out of search ────────────────────
+[[headers]]
+  for = "/confess/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
 
+[[headers]]
+  for = "/unredacted/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# ─── Named redirects ─────────────────────────────────────────────
+# /theses/ is the canonical home of the 95 Theses. The old alias points there.
 [[redirects]]
   from   = "/95-theses"
-  to     = "https://knowjack.substack.com/p/95-theses?r=3895d8"
+  to     = "/theses/"
   status = 301
 
-# ─── SPA fallback (serves index.html for any unmatched path) ─────
-[[redirects]]
-  from   = "/*"
-  to     = "/index.html"
-  status = 200
+# No SPA fallback. Unknown paths return a real 404 from /404.html,
+# which Netlify serves automatically. The old catch-all returned the
+# homepage with a 200 for every dead link, so search engines indexed
+# the homepage under any URL and broken links never showed up.
