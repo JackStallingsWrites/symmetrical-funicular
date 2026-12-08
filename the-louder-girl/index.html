@@ -13,18 +13,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="An aged paper poster taped to a painted cinder-block wall reads: A Night of Song for Mrs. Ledwell — Fund Her Fight. The bottom corner curls away from the wall.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#14110f;
-    --ink-2:#1c1815;
-    --bone:#e6dfd2;
-    --bone-dim:#a39a8c;
-    --graphite:#3a342e;
-    --blood:#8f2b2b;
-    --blood-bright:#b13a35;
-    --mono:'IBM Plex Mono',monospace;
-    --serif:'Spectral',Georgia,serif;
+    --ink:#0E0E10;
+    --ink-2:#0E0E10;
+    --bone:#F2EEE8;
+    --bone-dim:rgba(242,238,232,0.62);
+    --graphite:rgba(242,238,232,0.18);
+    --blood:#4B0F14;
+    --blood-bright:#F2EEE8;
+    --mono:'Montserrat',system-ui,sans-serif;
+    --serif:'EB Garamond',Georgia,serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -37,7 +37,7 @@
     font-size:19px;
     line-height:1.72;
   }
-  ::selection{background:var(--blood);color:var(--bone)}
+  ::selection{background:var(--bone);color:var(--ink)}
 
   .page{max-width:34em;margin:0 auto;padding:0 22px 120px}
 
@@ -59,14 +59,14 @@
     margin:36px 0 0;position:relative;
   }
   .rule::after{
-    content:'';position:absolute;left:0;top:0;height:1px;width:56px;background:var(--blood-bright);
+    content:'';position:absolute;left:0;top:0;height:1px;width:56px;background:var(--blood);
   }
   .byline{
     font-family:var(--mono);font-size:11px;letter-spacing:.18em;
     text-transform:uppercase;color:var(--bone-dim);
     margin-top:14px;display:flex;gap:18px;flex-wrap:wrap;
   }
-  .byline .fic{color:var(--blood-bright)}
+  .byline .fic{color: var(--bone)}
 
   /* ---------- story ---------- */
   article{margin-top:64px}
@@ -86,7 +86,7 @@
     font-size:.78em;letter-spacing:.2em;text-transform:uppercase;
     color:var(--bone);
   }
-  .poster.blood{color:var(--blood-bright)}
+  .poster.blood{color: var(--bone)}
   p.poster-line{margin:1.5em 0}
 
   /* intercom register */
@@ -104,7 +104,7 @@
   .endmark{margin:80px auto 0;display:flex;flex-direction:column;align-items:center;gap:26px}
   .endmark svg{width:180px;height:28px;display:block}
   .endmark path{fill:none;stroke:var(--graphite);stroke-width:1.5}
-  .endmark path.flick{stroke:var(--blood-bright);stroke-width:1.5}
+  .endmark path.flick{stroke:var(--blood);stroke-width:1.5}
   .colophon{
     font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;
     text-transform:uppercase;color:var(--bone-dim);text-align:center;
@@ -117,8 +117,8 @@
     .beat{margin:48px auto}
   }
   @media print{
-    body{background:#fff;color:#111}
-    .rule::after{background:#8f2b2b}
+    body{background:#F2EEE8;color:#0E0E10}
+    .rule::after{background:#4B0F14}
   }
 </style>
 </head>
