@@ -49,6 +49,17 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# ─── Keep VKC and the paid page out of search ────────────────────
+[[headers]]
+  for = "/confess/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/unredacted/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # ─── Named redirects ─────────────────────────────────────────────
 # /theses/ is the canonical home of the 95 Theses. The old alias points there.
 [[redirects]]
