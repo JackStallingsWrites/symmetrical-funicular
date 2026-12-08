@@ -12,20 +12,20 @@
   <title>Muses &amp; Roots — Jack Stallings</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --ink:        #1C1C1C;
-      --bone:       #F5F0E8;
-      --bone-dim:   rgba(245, 240, 232, 0.62);
-      --bone-faint: rgba(245, 240, 232, 0.10);
-      --oxblood:    #7A1E1E;
-      --oxblood-light:#A33A35;
-      --rule:       rgba(245, 240, 232, 0.12);
+      --ink:        #0E0E10;
+      --bone:       #F2EEE8;
+      --bone-dim:   rgba(242, 238, 232, 0.62);
+      --bone-faint: rgba(242, 238, 232, 0.10);
+      --oxblood:    #4B0F14;
+      --oxblood-light:#F2EEE8;
+      --rule:       rgba(242, 238, 232, 0.12);
       --serif:      'EB Garamond', Georgia, serif;
-      --sans:       'Inter', system-ui, sans-serif;
+      --sans:       'Montserrat', system-ui, sans-serif;
     }
 
     html { scroll-behavior: smooth; }
@@ -39,7 +39,7 @@
       overflow-x: hidden;
     }
 
-    ::selection { background: var(--oxblood); color: var(--bone); }
+    ::selection { background: var(--bone); color: var(--ink); }
 
     /* ── Nav ── */
     .nav {
@@ -47,7 +47,7 @@
       top: 0; left: 0; right: 0;
       z-index: 100;
       padding: 1rem clamp(1.25rem, 5vw, 3rem);
-      background: rgba(28, 28, 28, 0.92);
+      background: rgba(14, 14, 16, 0.92);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--bone-faint);
@@ -59,7 +59,7 @@
       font-family: var(--sans);
       font-size: 1.1rem;
       font-weight: 700;
-      color: var(--oxblood);
+      color: var(--bone);
       text-decoration: none;
       letter-spacing: 0.06em;
     }
@@ -82,15 +82,15 @@
       font-family: var(--sans);
       font-size: 0.75rem;
       font-weight: 600;
-      color: var(--bone);
-      background: var(--oxblood);
+      color: var(--ink);
+      background: var(--bone);
       padding: 0.45rem 1.1rem;
       border-radius: 2px;
       text-decoration: none;
       letter-spacing: 0.06em;
       transition: background 0.2s;
     }
-    .nav-cta:hover { background: var(--oxblood-light); }
+    .nav-cta:hover { background: var(--bone-dim); }
 
     /* ── Page ── */
     .page {
@@ -130,7 +130,7 @@
       align-items: center;
       gap: 0.5rem;
       background: var(--bone-faint);
-      border: 1px solid rgba(245, 240, 232, 0.18);
+      border: 1px solid rgba(242, 238, 232, 0.18);
       border-radius: 2px;
       padding: 0.45rem 0.9rem;
       font-family: var(--sans);
@@ -144,7 +144,7 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: var(--oxblood);
+      background: var(--bone);
       animation: pulse 2s ease-in-out infinite;
     }
     @keyframes pulse {
@@ -173,11 +173,11 @@
       padding: 1.75rem;
     }
     .show-card--primary {
-      border-color: rgba(122, 30, 30, 0.35);
-      background: rgba(122, 30, 30, 0.04);
+      border-color: rgba(75, 15, 20, 0.35);
+      background: rgba(242, 238, 232, 0.03);
     }
     .show-card--secondary {
-      background: rgba(245, 240, 232, 0.02);
+      background: rgba(242, 238, 232, 0.02);
     }
 
     .show-label {
@@ -185,7 +185,7 @@
       font-size: 0.6rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--oxblood-light);
+      color: var(--bone);
       margin-bottom: 0.75rem;
       font-weight: 600;
     }
@@ -210,7 +210,7 @@
       font-family: var(--sans);
       font-size: 0.72rem;
       letter-spacing: 0.1em;
-      color: var(--oxblood-light);
+      color: var(--bone);
       text-decoration: none;
       font-weight: 600;
       transition: color 0.2s;
@@ -243,8 +243,8 @@
 
     .btn {
       display: inline-block;
-      background: var(--oxblood);
-      color: var(--bone);
+      background: var(--bone);
+      color: var(--ink);
       padding: 0.85rem 2.25rem;
       font-family: var(--sans);
       font-size: 0.75rem;
@@ -255,7 +255,7 @@
       border-radius: 2px;
       transition: background 0.2s;
     }
-    .btn:hover { background: var(--oxblood-light); }
+    .btn:hover { background: var(--bone-dim); }
 
     /* ── Footer ── */
     .footer {
@@ -293,7 +293,7 @@
     <p class="sub">Charlotte-rooted conversations with Jack Stallings and Mack Greene &mdash; excavating the soil of the Queen City.</p>
 
     <div class="status-badge">
-      The Chico Series &middot; Episode 2 out now
+      The Chico Series &middot; All three episodes out now
     </div>
 
     <div class="show-grid">
@@ -304,7 +304,8 @@
         <p class="show-desc">Charlotte-rooted conversations about memory, place, and what Charlotte keeps trying to forget. With Jack Stallings and Mack Greene.</p>
         <p class="show-desc"><em>The Chico Series</em> &mdash; three episodes from a U-Haul out of Big Stone Gap, Virginia, July 2024.</p>
         <a href="/listen/chico-1-the-name/" class="show-link">Episode 1: The Name &rarr;</a><br>
-        <a href="/listen/chico-2-full-ride/" class="show-link">Episode 2: Full Ride &rarr;</a>
+        <a href="/listen/chico-2-full-ride/" class="show-link">Episode 2: Full Ride &rarr;</a><br>
+        <a href="/listen/chico-3-raw-xhaust/" class="show-link">Episode 3: Raw Xhaust &rarr;</a>
       </div>
 
       <div class="show-card show-card--secondary">

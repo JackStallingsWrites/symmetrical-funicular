@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
   <style>
     /* Page-specific reading styles — extends /style.css brand tokens */
@@ -30,7 +30,7 @@
       font-weight: 600;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: var(--bone);
       opacity: 0.85;
       margin-bottom: 1.5rem;
     }
@@ -69,12 +69,12 @@
       border: 1px solid var(--bone-faint);
       --media-background-color: var(--ink);
       --media-object-fit: cover;
-      --controls-backdrop-color: rgba(28,28,28,0.55);
+      --controls-backdrop-color: rgba(14, 14, 16, 0.55);
       --media-control-background: transparent;
-      --media-control-hover-background: rgba(245,240,232,0.10);
+      --media-control-hover-background: rgba(242, 238, 232, 0.10);
       --media-primary-color: var(--bone);
       --media-secondary-color: var(--bone);
-      --media-accent-color: var(--gold);
+      --media-accent-color: var(--bone);
       --title-display: none;
       --airplay-button-display: none;
       --cast-button-display: none;
@@ -92,29 +92,29 @@
     .movement { text-align: center; margin: 4rem 0 2rem; opacity: 0; transform: translateY(20px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
     .movement:first-child { margin-top: 2.5rem; }
     .movement.visible { opacity: 1; transform: none; }
-    .mv-num { display: block; font-family: var(--sans); font-size: 0.6rem; letter-spacing: 0.3em; color: var(--gold); opacity: 0.8; margin-bottom: 0.85rem; }
+    .mv-num { display: block; font-family: var(--sans); font-size: 0.6rem; letter-spacing: 0.3em; color: var(--bone); opacity: 0.8; margin-bottom: 0.85rem; }
     .mv-name { font-family: var(--serif); font-size: clamp(1.5rem, 4vw, 2.1rem); font-weight: 400; font-style: italic; color: var(--bone); letter-spacing: 0.02em; line-height: 1; }
     .mv-date { font-family: var(--sans); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bone-dim); opacity: 0.6; margin-top: 0.9rem; }
 
     .stanza { margin: 0 auto 2.2rem; max-width: 34rem; opacity: 0; transform: translateY(16px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
     .stanza.visible { opacity: 1; transform: none; }
-    .stanza p { font-size: 1.05rem; line-height: 1.8; color: var(--bone); opacity: 0.92; margin-bottom: 1rem; }
+    .stanza p { font-size: 1.2rem; line-height: 1.8; color: var(--bone); opacity: 0.92; margin-bottom: 1rem; }
     .stanza p:last-child { margin-bottom: 0; }
     .stanza em { font-style: italic; color: var(--bone-dim); }
-    .stanza .cap { font-family: var(--serif); font-size: 3.2rem; line-height: 0.7; float: left; margin: 0.3rem 0.5rem 0 0; color: var(--gold); font-weight: 500; }
+    .stanza .cap { font-family: var(--serif); font-size: 3.2rem; line-height: 0.7; float: left; margin: 0.3rem 0.5rem 0 0; color: var(--bone); font-weight: 500; }
 
     .thesis { text-align: center; margin: 3.2rem 0; opacity: 0; transform: translateY(16px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
     .thesis:first-child { margin-top: 2rem; }
     .thesis.visible { opacity: 1; transform: none; }
-    .th-num { display: block; font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--gold); letter-spacing: 0.05em; margin-bottom: 0.85rem; }
+    .th-num { display: block; font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--bone); letter-spacing: 0.05em; margin-bottom: 0.85rem; }
     .thesis p { font-size: 1.02rem; line-height: 1.75; color: var(--bone); opacity: 0.92; margin-bottom: 0.85rem; }
     .thesis p:last-child { margin-bottom: 0; }
 
     .end { max-width: 640px; margin: 0 auto; padding: 3.5rem var(--gutter); border-top: 1px solid var(--bone-faint); text-align: center; }
-    .end-mark { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--gold); opacity: 0.85; margin-bottom: 1.75rem; }
+    .end-mark { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--bone); opacity: 0.85; margin-bottom: 1.75rem; }
     .end p { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--bone-dim); margin-bottom: 1.5rem; }
-    .end a { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bone-dim); border-bottom: 1px solid var(--gold); padding-bottom: 0.18rem; transition: color 0.2s; }
-    .end a:hover { color: var(--gold); }
+    .end a { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bone-dim); border-bottom: 1px solid var(--oxblood); padding-bottom: 0.18rem; transition: color 0.2s; }
+    .end a:hover { color: var(--bone); }
 
     .footer-inner--slim { grid-template-columns: 1fr 1fr; max-width: 640px; }
 
