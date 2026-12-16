@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A professor told me once all we've got is squiggly lines.">
+  <meta property="og:title" content="Squiggly Lines — Jack Stallings">
+  <meta property="og:description" content="A professor told me once all we've got is squiggly lines.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jackstallings.com/read/squiggly-lines/">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title>Squiggly Lines — Jack Stallings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+    /* Reading page: bone ground, ink type. --ink is the ground, --bone the type. */
+      --ink:        #F2EEE8;
+      --bone:       #0E0E10;
+      --bone-dim:   rgba(14, 14, 16, 0.62);
+      --bone-faint: rgba(14, 14, 16, 0.12);
+      --oxblood:    #4B0F14;
+      --oxblood-light:#0E0E10;
+      --rule:       rgba(14, 14, 16, 0.14);
+      --serif:      'EB Garamond', 'Georgia', serif;
+      --sans:       'Montserrat', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--ink);
+      color: var(--bone);
+      font-family: var(--serif);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    ::selection { background: var(--bone); color: var(--ink); }
+
+    /* ── Nav ── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1rem clamp(1.25rem, 5vw, 3rem);
+      background: rgba(242, 238, 232, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--bone-faint);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-logo {
+      font-family: var(--sans);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--bone);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+    .nav-link {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--bone-dim);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+    .nav-link:hover { color: var(--bone); }
+    .nav-cta {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--bone);
+      padding: 0.45rem 1.1rem;
+      border-radius: 2px;
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--bone-dim); }
+
+    /* ── Page ── */
+    .page {
+      max-width: 34rem;
+      margin: 0 auto;
+      padding: 7rem clamp(1.25rem, 6vw, 2rem) 5rem;
+    }
+
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.64rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--bone-faint);
+      margin-bottom: 1.4rem;
+    }
+
+    h1 {
+      font-weight: 600;
+      font-size: clamp(2rem, 7vw, 2.9rem);
+      line-height: 1.06;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+    }
+
+    .sub {
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--bone-dim);
+      line-height: 1.65;
+      margin-bottom: 0.3rem;
+    }
+
+    .masthead-rule {
+      border: 0;
+      height: 1px;
+      background: var(--rule);
+      margin: 2.6rem 0 2.8rem;
+    }
+
+    /* ── Movement label ── */
+    .movement {
+      font-family: var(--sans);
+      font-size: 0.62rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--bone-faint);
+      margin-bottom: 1.5rem;
+      margin-top: 3rem;
+    }
+    .movement:first-of-type {
+      margin-top: 0;
+    }
+
+    /* ── Poem body ── */
+    .stanza {
+      margin-bottom: 1.85rem;
+      font-size: 1.18rem;
+      line-height: 1.62;
+    }
+    .stanza p { margin: 0; }
+    .stanza em { font-style: italic; color: var(--bone-dim); }
+
+    .refrain {
+      font-style: italic;
+      font-size: 1.22rem;
+      line-height: 1.5;
+      margin: 2.4rem 0;
+      padding-left: 1.1rem;
+      border-left: 2px solid var(--oxblood);
+      color: var(--bone);
+    }
+
+    /* ── Continue reading ── */
+    .continue-reading {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--bone-dim);
+    }
+    .continue-reading a {
+      color: var(--bone);
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+    .continue-reading a:hover { color: var(--bone); }
+
+    /* ── Colophon ── */
+    .colophon {
+      margin-top: 3.4rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid var(--rule);
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.13em;
+      line-height: 1.9;
+      text-transform: uppercase;
+      color: var(--bone-faint);
+    }
+    .colophon .name { color: var(--bone-dim); }
+
+    /* ── Subscribe nudge ── */
+    .subscribe-nudge {
+      margin-top: 3rem;
+      padding: 1.5rem;
+      border: 1px solid var(--bone-faint);
+      border-radius: 2px;
+      text-align: center;
+    }
+    .subscribe-nudge p {
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      color: var(--bone-dim);
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--bone);
+      color: var(--ink);
+      padding: 0.75rem 2rem;
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--bone-dim); }
+
+    @media (max-width: 600px) {
+      .nav-link { display: none; }
+    }
+  
+    /* One poem line per span: a line that wraps on a phone hangs, so it never reads as a break you wrote. */
+    .stanza .ln { display: block; padding-left: 1.25em; text-indent: -1.25em; }
+  </style>
+  <link rel="canonical" href="https://jackstallings.com/read/squiggly-lines/">
+  <meta property="og:image" content="https://jackstallings.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Squiggly Lines — Jack Stallings">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="/" class="nav-logo">TSJ</a>
+    <div class="nav-links">
+      <a href="/#about" class="nav-link">Writing</a>
+      <a href="/listen/" class="nav-link">Listen</a>
+      <a href="/confess/" class="nav-link">Confess</a>
+      <a href="https://knowjack.substack.com/subscribe" class="nav-cta" target="_blank" rel="noopener noreferrer">Subscribe</a>
+    </div>
+  </nav>
+
+  <main class="page">
+
+    <p class="eyebrow">Taste &amp; See Jack &middot; Poem</p>
+    <h1>Squiggly Lines</h1>
+
+    <hr class="masthead-rule">
+
+    <article aria-label="Squiggly Lines, a poem by Jack Stallings">
+    <div class="stanza"><p><span class="ln">A professor told me once</span><span class="ln">all we've got is squiggly lines.</span><span class="ln">Little marks we bend into letters,</span><span class="ln">mash into words,</span><span class="ln">and hand each other</span><span class="ln">like they're worth something.</span></p></div>
+    <div class="stanza"><p><span class="ln">He said it like bad news.</span></p></div>
+    <div class="stanza"><p><span class="ln">Sixteen years</span><span class="ln">I made the squiggles stand straight.</span><span class="ln">Sunday shoes. Buttoned to the throat.</span><span class="ln">Housebroken things</span><span class="ln">that came when called</span><span class="ln">and never once</span><span class="ln">pissed on the carpet.</span></p></div>
+    <div class="stanza"><p><span class="ln">I don't trust a tepid word anymore.</span><span class="ln">Tepid is bathwater</span><span class="ln">somebody else already sat in.</span></p></div>
+    <div class="stanza"><p><span class="ln">Give me cicada.</span><span class="ln">That little bastard</span><span class="ln">already sounds like August</span><span class="ln">chewing aluminum foil.</span></p></div>
+    <div class="stanza"><p><span class="ln">Give me quagmire—</span><span class="ln">mud in a necktie,</span><span class="ln">a word that walks in</span><span class="ln">already regretting its shoes.</span></p></div>
+    <div class="stanza"><p><span class="ln">Give me scooch,</span><span class="ln">because sometimes <em>move over</em></span><span class="ln">is too much damn sermon.</span><span class="ln">Scooch has hips.</span><span class="ln">Scooch knows the couch is full</span><span class="ln">and believes anyhow</span><span class="ln">there's room.</span></p></div>
+    <div class="stanza"><p><span class="ln">Ornery has elbows.</span><span class="ln">Curmudgeon has eyebrows.</span><span class="ln">Persnickety</span><span class="ln">checks the fork for fingerprints</span><span class="ln">and finicky</span><span class="ln">sends it back.</span></p></div>
+    <div class="stanza"><p><span class="ln">Language is a shindig</span><span class="ln">once you quit asking it to behave—</span><span class="ln">a smorgasbord, a little crass,</span><span class="ln">shenanigans by the potato salad,</span><span class="ln">meaning lolligagging out back</span><span class="ln">smoking something</span><span class="ln">it promised its mother it quit.</span></p></div>
+    <div class="stanza"><p><span class="ln">Then one evening</span><span class="ln">I caught verve</span><span class="ln">drinking from the garden hose,</span><span class="ln">mouth open, shirt soaked through,</span><span class="ln">and thought—</span><span class="ln">there you are.</span><span class="ln">You audacious</span><span class="ln">son of a bitch.</span></p></div>
+    <div class="stanza"><p><span class="ln">Because I don't want a vocabulary</span><span class="ln">that describes the world.</span><span class="ln">I want one that leaves fingerprints.</span><span class="ln">One that burgoens—</span><span class="ln">hell,</span><span class="ln">burgeons—</span><span class="ln">up through the cracks in the porch.</span></p></div>
+    <div class="stanza"><p><span class="ln">I want estranged</span><span class="ln">standing at the screen door</span><span class="ln">with a casserole</span><span class="ln">nobody asked for.</span><span class="ln">I want fortuitous</span><span class="ln">to bump into egregious</span><span class="ln">at the Food Lion</span><span class="ln">and both of them</span><span class="ln">pretend they don't remember</span><span class="ln">college.</span></p></div>
+    <div class="stanza"><p><span class="ln">I want cessation</span><span class="ln">to stop</span><span class="ln">right</span><span class="ln">there.</span></p></div>
+    <div class="stanza"><p><span class="ln">See?</span><span class="ln">Some words mean.</span><span class="ln">Some words move.</span><span class="ln">Some show up</span><span class="ln">with their own drum kit</span><span class="ln">and will not,</span><span class="ln">for love or doctrine,</span><span class="ln">acquiesce.</span></p></div>
+    <div class="stanza"><p><span class="ln">And when somebody asks</span><span class="ln">what the hell it's supposed to mean,</span><span class="ln">I hope the poem</span><span class="ln">has enough ornery to grin,</span><span class="ln">enough verve to shrug,</span><span class="ln">and the audacity to say</span><span class="ln"><em>I don't know.</em></span></p></div>
+    <div class="stanza"><p><span class="ln">Squiggly lines, the man said.</span><span class="ln">Sure.</span><span class="ln">And a cicada is just a bug.</span></p></div>
+    <div class="stanza"><p><span class="ln">But listen—</span><span class="ln">out past the porch light,</span><span class="ln">August, chewing foil.</span><span class="ln">Listen to that damn word go.</span></p></div>
+    </article>
+
+    <div class="colophon">
+      <div class="name">Jack Stallings</div>
+      <div>Taste &amp; See Jack</div>
+      <div>jackstallings.com/read/squiggly-lines</div>
+    </div>
+
+    <div class="subscribe-nudge">
+      <p>Something new every week: poems, stories, and Muses &amp; Roots.<br>Free by email. No algorithms. No noise.</p>
+      <a href="https://knowjack.substack.com/subscribe" class="btn" target="_blank" rel="noopener noreferrer">Pull Up a Chair &rarr;</a>
+    </div>
+
+  </main>
+
+</body>
+</html>
